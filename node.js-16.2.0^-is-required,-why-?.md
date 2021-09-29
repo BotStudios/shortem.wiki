@@ -1,1 +1,1 @@
-Since we're using [`discord.js@13^`](https://npmjs.com/discord.js), **node.js 16.2.0^** is required. Read [this](https://github.com/discordjs/discord.js/issues/5119) to learn more.
+Since we're using [`discord.js@13^`](https://npmjs.com/discord.js), **node.js 16.6.0^** is required. Read [this](https://github.com/discordjs/discord.js/issues/5119) to learn more.
