@@ -1,0 +1,1 @@
+Since we're using [`discord.js@13^`](https://npmjs.com/discord.js), `node.js 16.2.0^` is required
